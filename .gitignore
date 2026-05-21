@@ -1,0 +1,18 @@
+# Node modules
+frontend/node_modules/
+frontend/dist/
+
+# Haskell/Stack build files
+backend-server/.stack-work/
+
+# Database files
+*.db
+podcast.db
+
+# Environment variables (if you add them later)
+.env
+.env.local
+
+# OS specific files
+.DS_Store
+Thumbs.db
